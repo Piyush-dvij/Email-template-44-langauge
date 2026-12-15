@@ -1,0 +1,23 @@
+{
+  "name": "email-template-44-language",
+  "version": "1.0.0",
+  "description": "Send test email templates across 44 languages",
+  "scripts": {
+    "start:send-test-email-44": "cross-env ts-node send_test_email_44.ts",
+    "start:send-test-email-44-dry": "cross-env EMAIL_DRY_RUN=true ts-node send_test_email_44.ts",
+    "send-and-capture:email-templates": "cross-env EMAIL_CAPTURE_AFTER_SEND=true ts-node send_test_email_44.ts",
+    "capture:email-templates-44": "ts-node capture_email_templates_44.ts"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@playwright/test": "^1.57.0",
+    "dotenv": "^17.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "cross-env": "^10.1.0"
+  }
+}

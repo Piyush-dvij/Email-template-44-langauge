@@ -1,0 +1,26 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# secrets
+.env
+.env.local
+.env.*.local
+
+# build / test
+/dist
+/build
+/coverage
+/test-results
+/playwright-report
+/blob-report
+/.gmail-profile
+/.uat-browser-profile
+
+# misc
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/.vscode
